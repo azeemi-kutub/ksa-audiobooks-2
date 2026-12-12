@@ -10,3 +10,4 @@ The voice is computer generated.
 - کشکول (`kashkol/`), 286 chapters
 - خطبات ملتان (`khutbat-e-multan/`), 19 chapters
 - احسان و تصوف (`ahsan-o-tasawwuf/`), 420 chapters
+- روحانی حج و عمرہ (`roohani-hajj-o-umrah/`), 99 chapters
