@@ -7,3 +7,4 @@ The voice is computer generated.
 - روحانی ڈاک جلد اول (`roohani-daak-1/`), 259 chapters
 - توجیہات (`taujeehat/`), 52 chapters
 - تذکرہ قلندر بابا اولیاءؒ (`tazkira-qalandar-baba-auliya/`), 119 chapters
+- کشکول (`kashkol/`), 286 chapters
