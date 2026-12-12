@@ -8,3 +8,4 @@ The voice is computer generated.
 - توجیہات (`taujeehat/`), 52 chapters
 - تذکرہ قلندر بابا اولیاءؒ (`tazkira-qalandar-baba-auliya/`), 119 chapters
 - کشکول (`kashkol/`), 286 chapters
+- خطبات ملتان (`khutbat-e-multan/`), 19 chapters
