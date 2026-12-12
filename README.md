@@ -4,3 +4,4 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - شرحِ لوح و قلم (`sharah-lauh-o-qalam/`), 43 chapters
+- روحانی ڈاک جلد اول (`roohani-daak-1/`), 259 chapters
