@@ -9,3 +9,4 @@ The voice is computer generated.
 - تذکرہ قلندر بابا اولیاءؒ (`tazkira-qalandar-baba-auliya/`), 119 chapters
 - کشکول (`kashkol/`), 286 chapters
 - خطبات ملتان (`khutbat-e-multan/`), 19 chapters
+- احسان و تصوف (`ahsan-o-tasawwuf/`), 420 chapters
