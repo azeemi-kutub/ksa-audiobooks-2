@@ -5,3 +5,4 @@ The voice is computer generated.
 
 - شرحِ لوح و قلم (`sharah-lauh-o-qalam/`), 43 chapters
 - روحانی ڈاک جلد اول (`roohani-daak-1/`), 259 chapters
+- توجیہات (`taujeehat/`), 52 chapters
