@@ -14,3 +14,4 @@ The voice is computer generated.
 - روحانی علاج (`roohani-ilaj/`), 220 chapters
 - بارانِ رحمت (`baran-e-rehmat/`), 9 chapters
 - بچوں کے محمد ﷺ جلد اول (`bachon-ke-muhammad-1/`), 11 chapters
+- بچوں کے محمد ﷺ جلد دوم (`bachon-ke-muhammad-2/`), 9 chapters
