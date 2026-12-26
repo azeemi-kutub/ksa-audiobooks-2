@@ -12,3 +12,4 @@ The voice is computer generated.
 - احسان و تصوف (`ahsan-o-tasawwuf/`), 420 chapters
 - روحانی حج و عمرہ (`roohani-hajj-o-umrah/`), 99 chapters
 - روحانی علاج (`roohani-ilaj/`), 220 chapters
+- بارانِ رحمت (`baran-e-rehmat/`), 9 chapters
