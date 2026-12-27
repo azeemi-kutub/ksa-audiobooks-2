@@ -15,3 +15,4 @@ The voice is computer generated.
 - بارانِ رحمت (`baran-e-rehmat/`), 9 chapters
 - بچوں کے محمد ﷺ جلد اول (`bachon-ke-muhammad-1/`), 11 chapters
 - بچوں کے محمد ﷺ جلد دوم (`bachon-ke-muhammad-2/`), 9 chapters
+- حضرت صالح علیہ السلام (`hazrat-saleh/`), 1 chapters
